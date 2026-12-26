@@ -1,0 +1,20 @@
+{
+  "name": "rishikesh-stays",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node_modules/node/bin/node node_modules/nuxi/bin/nuxi.mjs dev",
+    "build": "node_modules/node/bin/node node_modules/nuxi/bin/nuxi.mjs build",
+    "generate": "node_modules/node/bin/node node_modules/nuxi/bin/nuxi.mjs generate",
+    "preview": "node_modules/node/bin/node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nuxt": "~3.12.4",
+    "vue": "^3.4.0",
+    "vue-router": "^4.4.0"
+  },
+  "devDependencies": {
+    "node": "^20.20.2",
+    "nuxi": "^3.12.0"
+  }
+}
